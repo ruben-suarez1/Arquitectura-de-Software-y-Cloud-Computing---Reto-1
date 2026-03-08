@@ -1,0 +1,11 @@
+UDP RTT Benchmark (localhost)
+iterations_total=20000
+warmup_discarded=500
+samples=19500
+min_us=41.20
+avg_us=69.22
+p50_us=64.80
+p95_us=94.10
+p99_us=123.00
+max_us=524.50
+timestamp=2026-02-12T00:21:38.282Z
